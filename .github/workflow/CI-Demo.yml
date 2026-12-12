@@ -1,0 +1,8 @@
+name: CI DEMO
+on: push
+jobs:
+  tests:
+    runs on: ubuntu-latest
+    steps:
+      name: Demo Pipeline
+      run: echo "This is demo pipeline"
